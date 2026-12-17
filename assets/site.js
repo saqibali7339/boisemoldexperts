@@ -18,7 +18,7 @@
         body.innerHTML = trail.length ? '<div class="path">' + trail.map(function(t){ return '<span>' + t + '</span>'; }).join('') + '</div>' : '';
         res.hidden = false;
         res.innerHTML = '<span class="kicker">' + (n.k || 'Our read') + '</span><h3>' + n.r + '</h3><p>' + n.p + '</p>' +
-          '<a class="btn btn-call" href="' + document.querySelector('[data-call]').getAttribute('href') + '">' + (n.cta || 'Call to talk it through') + '</a> ' +
+          '<a class="btn btn-call" href="' + document.querySelector('[data-connect]').getAttribute('href') + '">' + (n.cta || 'Get connected with a local provider') + '</a> ' +
           '<button class="reset" type="button">Start over</button>';
         res.querySelector('.reset').onclick = function(){ trail = []; res.hidden = true; show(data.start); };
         return;
